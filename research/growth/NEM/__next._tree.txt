@@ -1,0 +1,9 @@
+:HL["/chain-effects/_next/static/chunks/361w87mea3yxc.css","style"]
+:HL["/chain-effects/_next/static/chunks/3rfvitlejc1gy.css","style"]
+:HL["/chain-effects/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/chain-effects/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"ticker","t":"d","k":"NEM","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"growth","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"research","h":96,"c":"$Q2"}]]
+0:{"b":"g7BnyVQVM2rdfQEHHQZtw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
